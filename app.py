@@ -5,7 +5,7 @@ from config import (
     initialize_generative_model,
     initialize_embedding_model
 )
-from reg_core import get_rag_response
+from rag_core import get_rag_response
 from knowledge_manager import process_and_embed_file
 
 # --- Inisialisasi Aplikasi ---
